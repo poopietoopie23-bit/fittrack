@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple personal workout, cardio, weight, and nutrition tracker.">
+  <title>FitLog</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header><div>
+    <strong>FitLog</strong>
+    <nav aria-label="Main navigation"></nav>
+    <button id="theme" type="button" aria-label="Toggle dark mode" aria-pressed="false">☾</button>
+  </div></header>
+  <div id="storage-warning" class="storage-warning" role="alert" hidden>
+    Browser storage is unavailable. Entries will be kept only until you leave or refresh this page.
+  </div>
+  <main></main>
+  <dialog><form></form></dialog>
+  <noscript>FitLog requires JavaScript. Enable it in your browser to log workouts and nutrition.</noscript>
+</body>
+</html>
